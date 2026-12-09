@@ -1,20 +1,20 @@
 {
-  "name": "pydruid",
-  "package": "pydruid",
-  "version": "1.0.0",
-  "title": "مكتبة pydruid — مكتبة pydruid للغة APL للغة APL",
-  "description": "مكتبة pydruid للغة APL. كلمات عربية للغة APL تلف حزمة pydruid.",
-  "entry": "pydruid_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pydruid"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pydruid"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pydruid"
+ "name": "pydruid",
+ "package": "pydruid",
+ "version": "1.0.0",
+ "title": "مكتبة pydruid للغة APL",
+ "description": "مكتبة pydruid للغة APL. كلمات عربية للغة APL تلف حزمة pydruid.",
+ "entry": "pydruid_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pydruid"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pydruid"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pydruid"
 }
