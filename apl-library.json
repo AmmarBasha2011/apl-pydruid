@@ -3,7 +3,7 @@
  "package": "pydruid",
  "version": "1.0.0",
  "title": "مكتبة pydruid للغة APL",
- "description": "مكتبة pydruid للغة APL. كلمات عربية للغة APL تلف حزمة pydruid.",
+ "description": "استعلام قاعدة Druid بأسماء عربية: العملاء والاستعلامات غير المتزامنة.",
  "entry": "pydruid_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
